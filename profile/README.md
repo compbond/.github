@@ -25,7 +25,7 @@ Published by **Prepflora Ltd** (registered in England and Wales, UK Companies Ho
 | Platform | Package | Coverage |
 | :--- | :--- | :--- |
 | **Web Portal** | [compbond.com/open-data](https://compbond.com/open-data) | Interactive 879-row explorer, 33 client-side statutory calculators, and [Methodology](https://compbond.com/methodology) |
-| **Zenodo / DataCite** | [DOI `10.5281/zenodo.24745495`](https://doi.org/10.5281/zenodo.24745495) | Permanent versioned scholarly archive (`v2026.12.5`) |
+| **Zenodo / DataCite** | [DOI `10.5281/zenodo.24745495`](https://doi.org/10.5281/zenodo.24745495) | Permanent versioned scholarly archive (`v2026.12.5` · Version DOI [`10.5281/zenodo.24885412`](https://doi.org/10.5281/zenodo.24885412)) |
 | **Kaggle #1 (Master)** | [`compbond/us-workers-comp-surety-bls-open-data`](https://www.kaggle.com/datasets/compbond/us-workers-comp-surety-bls-open-data) | Full 10-table master suite (`10.0 / 10` Usability) |
 | **Kaggle #2 (Labor & OSHA)** | [`compbond/us-workplace-safety-wages-osha-panel`](https://www.kaggle.com/datasets/compbond/us-workplace-safety-wages-osha-panel) | 51-jurisdiction BLS QCEW wages, 46-NAICS OSHA SOII rates & TTD benefit lag ([Notebook](https://www.kaggle.com/code/compbond/us-workplace-safety-wages-osha-econometrics)) |
 | **Kaggle #3 (Surety & DMV)** | [`compbond/us-commercial-surety-bond-dmv-rules-2026`](https://www.kaggle.com/datasets/compbond/us-commercial-surety-bond-dmv-rules-2026) | 50-state contractor license, auto dealer, DMV bonded title & federal surety rules ([Notebook](https://www.kaggle.com/code/compbond/us-50-state-surety-bond-contractor-dmv-analysis)) |
